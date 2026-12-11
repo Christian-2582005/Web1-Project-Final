@@ -1,0 +1,50 @@
+/* Tailwind CSS v4 - file sumber. Hasil build: output.css */
+@import "tailwindcss";
+
+/* Folder yang dipindai untuk nama class */
+@source "../../*.html";
+@source "../js/*.js";
+
+/* Font judul (Anton, lisensi OFL, lihat assets/fonts/OFL.txt) */
+@font-face {
+    font-family: "Anton";
+    src: url("../fonts/Anton-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+
+/* Warna tema mengikuti portofolio grafis: merah, krem, putih tulang */
+@theme {
+    --color-brand: #c4201a;
+    --color-brand-dark: #97140f;
+    --color-brand-soft: #f5e9d3;
+    --color-cream: #f0eacf;
+    --color-slate-50: #efeeec;
+    --font-display: "Anton", Impact, sans-serif;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* Judul tebal dan tinggi, dengan aksen bintang */
+@layer components {
+    h1, h2, header a.text-xl {
+        font-family: var(--font-display);
+        text-transform: uppercase;
+        letter-spacing: 0.01em;
+    }
+    h1, h2 {
+        font-synthesis: none;
+    }
+    main h1::after {
+        content: " *";
+        color: var(--color-brand);
+    }
+}
+
+/* Nama di header diberi sedikit jarak antar huruf */
+header a.text-xl {
+    letter-spacing: 0.02em;
+}

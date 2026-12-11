@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Christian Karamoy</title>
+    <meta name="description" content="Background, education, skills, and interests of Christian Anugrah Pay Karamoy.">
+    <link rel="stylesheet" href="assets/css/output.css">
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body class="flex min-h-screen flex-col bg-slate-50 font-sans text-slate-800 antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-brand">Skip to content</a>
+
+    <!-- Header dan navigasi -->
+    <header class="bg-brand text-white shadow">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+            <a href="index.html" class="flex items-center gap-3 text-xl font-bold tracking-tight">
+                <img src="assets/images/fti-logo.png" alt="FTI logo" width="127" height="160" class="h-10 w-auto">
+                Christian Karamoy
+            </a>
+            <button id="menuButton" type="button" aria-expanded="false" aria-controls="menu"
+                    class="rounded-lg border border-white/40 px-3 py-1.5 text-sm font-semibold transition hover:bg-white/10 focus:outline-2 focus:outline-white md:hidden">
+                Menu
+            </button>
+            <nav aria-label="Main navigation" class="w-full md:w-auto">
+                <ul id="menu" class="hidden flex-col gap-1 md:flex md:flex-row">
+                    <li><a href="index.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Home</a></li>
+                    <li><a href="about.html" class="block rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand" aria-current="page">About</a></li>
+                    <li><a href="portfolio.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Portfolio</a></li>
+                    <li><a href="grade.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Grade System</a></li>
+                    <li><a href="registration.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Registration</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="mx-auto w-full max-w-6xl flex-1 px-4 py-10">
+        <h1 class="mb-2 text-4xl font-extrabold text-slate-900">About Me</h1>
+        <p class="mb-8 text-slate-600">A closer look at my background, skills, and goals.</p>
+
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
+
+            <!-- Profil -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-3" aria-labelledby="profile-title">
+                <div class="grid items-start gap-6 md:grid-cols-[220px_1fr]">
+                    <img src="assets/images/profile.jpg" alt="Recent photo of Christian Anugrah Pay Karamoy"
+                         width="220" height="293"
+                         class="mx-auto aspect-3/4 w-full max-w-55 rounded-2xl border-4 border-brand object-cover shadow-md">
+                    <div>
+                        <h2 id="profile-title" class="mb-3 text-2xl font-bold text-brand">Christian Anugrah Pay Karamoy</h2>
+                        <p class="mb-3 text-slate-700">
+                            I'm an Information Systems student at Universitas Advent Indonesia. I enjoy learning about
+                            technology and applying it to real-world problems, and I like turning ideas into clean,
+                            easy-to-use websites.
+                        </p>
+                        <p class="mb-5 text-slate-700">
+                            My goal is to build innovative solutions that improve people's lives, starting with
+                            strong web development fundamentals.
+                        </p>
+                        <dl class="grid gap-3 sm:grid-cols-2">
+                        <div><dt class="text-sm font-semibold text-brand">Full name</dt><dd>Christian Anugrah Pay Karamoy</dd></div>
+                        <div><dt class="text-sm font-semibold text-brand">NIM</dt><dd>2582005</dd></div>
+                        <div><dt class="text-sm font-semibold text-brand">Study program</dt><dd>Information Systems (Sistem Informasi), batch 2025</dd></div>
+                        <div><dt class="text-sm font-semibold text-brand">Email</dt><dd class="wrap-anywhere"><a class="text-brand underline hover:text-brand-dark" href="mailto:karamoychristian07@gmail.com">karamoychristian07@gmail.com</a></dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pendidikan -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-2" aria-labelledby="edu-title">
+                <h2 id="edu-title" class="mb-4 text-2xl font-bold text-brand">Education</h2>
+                <p class="mb-4 text-slate-700"><span class="font-semibold">Universitas Advent Indonesia</span>, Bachelor of Information Systems (2025 - present).</p>
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse text-left text-sm">
+                        <caption class="pb-2 text-left font-semibold">GPA per semester</caption>
+                        <thead>
+                            <tr class="bg-brand text-white">
+                                <th scope="col" class="border border-slate-200 px-3 py-2">No</th>
+                                <th scope="col" class="border border-slate-200 px-3 py-2">Semester</th>
+                                <th scope="col" class="border border-slate-200 px-3 py-2">Academic Year</th>
+                                <th scope="col" class="border border-slate-200 px-3 py-2">GPA</th>
+                            </tr>
+                        </thead>
+                        <tbody class="[&>tr:nth-child(even)]:bg-slate-50">
+                            <tr><td class="border border-slate-200 px-3 py-2">1</td><td class="border border-slate-200 px-3 py-2">Odd Semester</td><td class="border border-slate-200 px-3 py-2">2025/2026</td><td class="border border-slate-200 px-3 py-2">3.90</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-2">2</td><td class="border border-slate-200 px-3 py-2">Even Semester</td><td class="border border-slate-200 px-3 py-2">2025/2026</td><td class="border border-slate-200 px-3 py-2">3.72</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Minat -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm" aria-labelledby="interest-title">
+                <h2 id="interest-title" class="mb-4 text-2xl font-bold text-brand">Interests</h2>
+                <ul class="flex flex-wrap gap-2">
+                    <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Reading books</li>
+                    <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Video games</li>
+                    <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Music</li>
+                    <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Designing</li>
+                    <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Movies</li>
+                    <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">New technology</li>
+                </ul>
+            </section>
+
+            <!-- Keterampilan -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-3" aria-labelledby="skills-title">
+                <h2 id="skills-title" class="mb-4 text-2xl font-bold text-brand">Skills</h2>
+                <div class="grid gap-6 md:grid-cols-2">
+                    <div>
+                        <h3 class="mb-2 font-bold text-slate-800">Technical</h3>
+                        <ul class="flex flex-wrap gap-2">
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">HTML5 &amp; semantic markup</li>
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">CSS3, Flexbox &amp; Grid</li>
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">JavaScript DOM &amp; events</li>
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Tailwind CSS</li>
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Git &amp; GitHub</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="mb-2 font-bold text-slate-800">Non-technical</h3>
+                        <ul class="flex flex-wrap gap-2">
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Teamwork</li>
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Communication</li>
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Time management</li>
+                            <li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Adaptability</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pengalaman -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-2" aria-labelledby="exp-title">
+                <h2 id="exp-title" class="mb-4 text-2xl font-bold text-brand">Experience &amp; activities</h2>
+                <ul class="space-y-4">
+                    <li class="border-l-4 border-brand pl-4">
+                        <h3 class="font-bold">Choir member, Voice of Covenant</h3>
+                        <p class="text-sm text-slate-600">Performed to welcome new students during campus orientation.</p>
+                    </li>
+                    <li class="border-l-4 border-brand pl-4">
+                        <h3 class="font-bold">Part-time staff, Ayam Joyo Galaxy</h3>
+                        <p class="text-sm text-slate-600">Worked busy shifts alongside friends and learned to stay efficient under pressure.</p>
+                    </li>
+                    <li class="border-l-4 border-brand pl-4">
+                        <h3 class="font-bold">Delivery rider, Sejuta Jiwa</h3>
+                        <p class="text-sm text-slate-600">Delivered coffee on foot and by bike, which built stamina and discipline.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Tautan profesional -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm" aria-labelledby="links-title">
+                <h2 id="links-title" class="mb-4 text-2xl font-bold text-brand">Find me online</h2>
+                <ul class="space-y-2">
+                    <li><a class="text-brand underline hover:text-brand-dark" href="mailto:karamoychristian07@gmail.com">Email</a></li>
+                    <li><a class="text-brand underline hover:text-brand-dark" href="https://www.linkedin.com/in/christian-karamoy-1b9554365/" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a class="text-brand underline hover:text-brand-dark" href="https://github.com/Christian-2582005" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a class="text-brand underline hover:text-brand-dark" href="https://www.instagram.com/crispkaramoy/" target="_blank" rel="noopener">Instagram</a></li>
+                </ul>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 border-t-4 border-brand bg-slate-900 py-8 text-center text-sm text-slate-400">
+        <div class="mx-auto max-w-6xl space-y-1 px-4">
+            <p class="font-semibold text-white">Christian Anugrah Pay Karamoy</p>
+            <p>Information Systems, Universitas Advent Indonesia</p>
+            <p>&copy; <span id="year">2026</span> | Web Programming I Final Project</p>
+        </div>
+    </footer>
+</body>
+</html>

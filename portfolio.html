@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Christian Karamoy</title>
+    <meta name="description" content="Projects by Christian Anugrah Pay Karamoy with screenshots, technologies, and contributions.">
+    <link rel="stylesheet" href="assets/css/output.css">
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body class="flex min-h-screen flex-col bg-slate-50 font-sans text-slate-800 antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-brand">Skip to content</a>
+
+    <!-- Header dan navigasi -->
+    <header class="bg-brand text-white shadow">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+            <a href="index.html" class="flex items-center gap-3 text-xl font-bold tracking-tight">
+                <img src="assets/images/fti-logo.png" alt="FTI logo" width="127" height="160" class="h-10 w-auto">
+                Christian Karamoy
+            </a>
+            <button id="menuButton" type="button" aria-expanded="false" aria-controls="menu"
+                    class="rounded-lg border border-white/40 px-3 py-1.5 text-sm font-semibold transition hover:bg-white/10 focus:outline-2 focus:outline-white md:hidden">
+                Menu
+            </button>
+            <nav aria-label="Main navigation" class="w-full md:w-auto">
+                <ul id="menu" class="hidden flex-col gap-1 md:flex md:flex-row">
+                    <li><a href="index.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Home</a></li>
+                    <li><a href="about.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">About</a></li>
+                    <li><a href="portfolio.html" class="block rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand" aria-current="page">Portfolio</a></li>
+                    <li><a href="grade.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Grade System</a></li>
+                    <li><a href="registration.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Registration</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="mx-auto w-full max-w-6xl flex-1 px-4 py-10">
+        <h1 class="mb-2 text-4xl font-extrabold text-slate-900">Project Portfolio</h1>
+        <p class="mb-8 max-w-3xl text-slate-600">
+            Web, film, and design projects from my studies. Each one includes an image, a short description,
+            the tools or skills I used, and my own contribution.
+        </p>
+
+        <div class="grid gap-6 md:grid-cols-2">
+            <article class="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                <img src="assets/images/project-website-final.jpg" alt="Home page of my personal website with a large cream name on a red background and a cut-out photo of me" width="800" height="450" loading="lazy"
+                     class="aspect-video w-full border-b border-slate-200 object-cover object-top">
+                <div class="flex flex-1 flex-col p-6">
+                    <p class="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">Individual project</p>
+                    <h2 class="mb-2 text-xl font-bold text-brand">Personal Website</h2>
+                    <p class="mb-4 text-slate-700">A responsive five-page website that brings my profile, projects, grade system, and registration form into one place. It is a redesign of my mid-semester website in the style of my creative portfolio.</p>
+                    <h3 class="mb-1 text-sm font-bold">Technologies used</h3>
+                    <ul class="mb-4 flex flex-wrap gap-2"><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">HTML5</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Tailwind CSS</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">JavaScript</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Responsive Design</li></ul>
+                    <h3 class="mb-1 text-sm font-bold">My contribution</h3>
+                    <p class="mb-5 text-sm text-slate-600">I planned the structure and content, built the pages, and chose the visual style based on my creative portfolio.</p>
+                    <a href="https://github.com/Christian-2582005" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg border-2 border-brand px-5 py-2.5 font-semibold text-brand transition hover:-translate-y-0.5 hover:bg-brand hover:text-white focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 active:scale-95 mt-auto">View on GitHub</a>
+                </div>
+            </article>
+            <article class="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                <img src="assets/images/project-namines.jpg" alt="Poster of the independent film Namines showing the cast gathered in a dim workshop" width="800" height="450" loading="lazy"
+                     class="aspect-video w-full border-b border-slate-200 object-cover object-top">
+                <div class="flex flex-1 flex-col p-6">
+                    <p class="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">Group project</p>
+                    <h2 class="mb-2 text-xl font-bold text-brand">Namines (Independent Film)</h2>
+                    <p class="mb-4 text-slate-700">A 52-minute independent film that grew from a small project into a full production. The challenge was finishing it on a budget of only Rp500.000.</p>
+                    <h3 class="mb-1 text-sm font-bold">Skills used</h3>
+                    <ul class="mb-4 flex flex-wrap gap-2"><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Directing</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Producing</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Screenwriting</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Videography</li></ul>
+                    <h3 class="mb-1 text-sm font-bold">My contribution</h3>
+                    <p class="mb-5 text-sm text-slate-600">I developed the concept, recruited the crew, worked on the script, and directed the camera work, actors, and pacing.</p>
+                    <a href="https://www.youtube.com/watch?v=ofe28Q8LqBU" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg border-2 border-brand px-5 py-2.5 font-semibold text-brand transition hover:-translate-y-0.5 hover:bg-brand hover:text-white focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 active:scale-95 mt-auto">Watch on YouTube</a>
+                </div>
+            </article>
+            <article class="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                <img src="assets/images/project-creative.jpg" alt="Cover of my creative portfolio with the word Portfolio above black and white artwork of a person in tall grass" width="800" height="450" loading="lazy"
+                     class="aspect-video w-full border-b border-slate-200 object-cover object-top">
+                <div class="flex flex-1 flex-col p-6">
+                    <p class="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">Individual project</p>
+                    <h2 class="mb-2 text-xl font-bold text-brand">Creative Portfolio</h2>
+                    <p class="mb-4 text-slate-700">A nine-page visual portfolio that presents my skills, experience, film and design work, and certificates in one document for people who want to see what I can do.</p>
+                    <h3 class="mb-1 text-sm font-bold">Skills used</h3>
+                    <ul class="mb-4 flex flex-wrap gap-2"><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Graphic design</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Layout</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Typography</li></ul>
+                    <h3 class="mb-1 text-sm font-bold">My contribution</h3>
+                    <p class="mb-5 text-sm text-slate-600">I designed the pages and put together the content.</p>
+                    <a href="https://drive.google.com/file/d/1MHWWPRpHf9xgif-LkB12e2CQa-D4u3V7/view?usp=sharing" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg border-2 border-brand px-5 py-2.5 font-semibold text-brand transition hover:-translate-y-0.5 hover:bg-brand hover:text-white focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 active:scale-95 mt-auto">View the portfolio</a>
+                </div>
+            </article>
+            <article class="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                <img src="assets/images/project-cybercup.jpg" alt="CyberCup event logo with a castle-shaped robot mascot above the wordmark" width="800" height="450" loading="lazy"
+                     class="aspect-video w-full border-b border-slate-200 object-cover object-top">
+                <div class="flex flex-1 flex-col p-6">
+                    <p class="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">Group project</p>
+                    <h2 class="mb-2 text-xl font-bold text-brand">CyberCup 6.0 Event Logo</h2>
+                    <p class="mb-4 text-slate-700">Visual identity for CyberCup 6.0, themed Game of Codes: The Throne of Innovation. The goal was a recognisable logo the event could use across its media.</p>
+                    <h3 class="mb-1 text-sm font-bold">Skills used</h3>
+                    <ul class="mb-4 flex flex-wrap gap-2"><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Logo design</li><li class="rounded-full bg-brand-soft px-3 py-1 text-sm font-medium text-brand">Visual identity</li></ul>
+                    <h3 class="mb-1 text-sm font-bold">My contribution</h3>
+                    <p class="mb-5 text-sm text-slate-600">As Multimedia Division staff of HIMA FTI, I worked on the event logo as part of the team.</p>
+                    
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 border-t-4 border-brand bg-slate-900 py-8 text-center text-sm text-slate-400">
+        <div class="mx-auto max-w-6xl space-y-1 px-4">
+            <p class="font-semibold text-white">Christian Anugrah Pay Karamoy</p>
+            <p>Information Systems, Universitas Advent Indonesia</p>
+            <p>&copy; <span id="year">2026</span> | Web Programming I Final Project</p>
+        </div>
+    </footer>
+</body>
+</html>

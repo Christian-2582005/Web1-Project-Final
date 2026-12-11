@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade System | Christian Karamoy</title>
+    <meta name="description" content="Interactive grade calculator using the UNAI grading standard, built with JavaScript and Tailwind CSS.">
+    <link rel="stylesheet" href="assets/css/output.css">
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/grade.js" defer></script>
+</head>
+<body class="flex min-h-screen flex-col bg-slate-50 font-sans text-slate-800 antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-brand">Skip to content</a>
+
+    <!-- Header dan navigasi -->
+    <header class="bg-brand text-white shadow">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+            <a href="index.html" class="flex items-center gap-3 text-xl font-bold tracking-tight">
+                <img src="assets/images/fti-logo.png" alt="FTI logo" width="127" height="160" class="h-10 w-auto">
+                Christian Karamoy
+            </a>
+            <button id="menuButton" type="button" aria-expanded="false" aria-controls="menu"
+                    class="rounded-lg border border-white/40 px-3 py-1.5 text-sm font-semibold transition hover:bg-white/10 focus:outline-2 focus:outline-white md:hidden">
+                Menu
+            </button>
+            <nav aria-label="Main navigation" class="w-full md:w-auto">
+                <ul id="menu" class="hidden flex-col gap-1 md:flex md:flex-row">
+                    <li><a href="index.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Home</a></li>
+                    <li><a href="about.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">About</a></li>
+                    <li><a href="portfolio.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Portfolio</a></li>
+                    <li><a href="grade.html" class="block rounded-full bg-white px-4 py-2 text-sm font-semibold text-brand" aria-current="page">Grade System</a></li>
+                    <li><a href="registration.html" class="block rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-white/20">Registration</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="mx-auto w-full max-w-6xl flex-1 px-4 py-10">
+        <h1 class="mb-2 text-4xl font-extrabold text-slate-900">Student Grade Management System</h1>
+        <p class="mb-8 max-w-3xl text-slate-600">
+            Enter a student's name, NIM, and three assignment scores (0 to 100). The average is rounded
+            to the nearest whole number before it is converted using the UNAI grading standard.
+        </p>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+
+            <!-- Form input -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm" aria-labelledby="form-title">
+                <h2 id="form-title" class="mb-4 text-2xl font-bold text-brand">Enter scores</h2>
+                <form id="gradeForm" novalidate class="space-y-4">
+                    <div>
+                        <label for="studentName" class="mb-1 block text-sm font-semibold">Student Name</label>
+                        <input id="studentName" name="studentName" type="text" placeholder="e.g. Christian Karamoy" autocomplete="off" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 shadow-sm transition hover:border-slate-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40">
+                        
+                        <p id="error-name" class="mt-1 hidden text-sm font-medium text-red-600" role="alert"></p>
+                    </div>
+                    <div>
+                        <label for="nim" class="mb-1 block text-sm font-semibold">Student ID (NIM)</label>
+                        <input id="nim" name="nim" type="text" inputmode="numeric" placeholder="e.g. 2582007" autocomplete="off" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 shadow-sm transition hover:border-slate-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40">
+                        
+                        <p id="error-nim" class="mt-1 hidden text-sm font-medium text-red-600" role="alert"></p>
+                    </div>
+                    <div>
+                        <label for="task1" class="mb-1 block text-sm font-semibold">Assignment 1 Score</label>
+                        <input id="task1" name="task1" type="number" min="0" max="100" step="any" inputmode="decimal" placeholder="0 - 100" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 shadow-sm transition hover:border-slate-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40">
+                        
+                        <p id="error-task1" class="mt-1 hidden text-sm font-medium text-red-600" role="alert"></p>
+                    </div>
+                    <div>
+                        <label for="task2" class="mb-1 block text-sm font-semibold">Assignment 2 Score</label>
+                        <input id="task2" name="task2" type="number" min="0" max="100" step="any" inputmode="decimal" placeholder="0 - 100" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 shadow-sm transition hover:border-slate-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40">
+                        
+                        <p id="error-task2" class="mt-1 hidden text-sm font-medium text-red-600" role="alert"></p>
+                    </div>
+                    <div>
+                        <label for="task3" class="mb-1 block text-sm font-semibold">Assignment 3 Score</label>
+                        <input id="task3" name="task3" type="number" min="0" max="100" step="any" inputmode="decimal" placeholder="0 - 100" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 shadow-sm transition hover:border-slate-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/40">
+                        
+                        <p id="error-task3" class="mt-1 hidden text-sm font-medium text-red-600" role="alert"></p>
+                    </div>
+
+                    <p id="feedback" role="status" aria-live="polite" class="hidden rounded-lg border px-4 py-3 text-sm font-medium"></p>
+
+                    <div class="flex flex-wrap gap-3">
+                        <button type="submit" class="inline-flex items-center justify-center rounded-lg bg-brand px-5 py-2.5 font-semibold text-white shadow transition hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 active:scale-95">Calculate Grade</button>
+                        <button type="reset" class="inline-flex items-center justify-center rounded-lg border-2 border-brand px-5 py-2.5 font-semibold text-brand transition hover:-translate-y-0.5 hover:bg-brand hover:text-white focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 active:scale-95">Reset</button>
+                    </div>
+                </form>
+            </section>
+
+            <div class="space-y-6">
+
+                <!-- Laporan hasil (muncul setelah perhitungan berhasil) -->
+                <section id="report" class="hidden rounded-2xl border border-green-300 bg-green-50 p-6 shadow-sm" aria-live="polite" aria-labelledby="report-title">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Result</p>
+                    <h2 id="report-title" class="mb-3 text-2xl font-bold text-brand">Student Grade Report</h2>
+                    <p><span class="font-semibold">Student Name:</span> <span id="reportName"></span></p>
+                    <p class="mb-5"><span class="font-semibold">NIM:</span> <span id="reportNim"></span></p>
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div><p class="text-sm text-slate-600">Average Score</p><p id="reportAverage" class="text-3xl font-extrabold text-brand"></p></div>
+                        <div><p class="text-sm text-slate-600">Letter Grade</p><p id="reportLetter" class="text-3xl font-extrabold text-brand"></p></div>
+                        <div><p class="text-sm text-slate-600">Grade Point</p><p id="reportPoint" class="text-3xl font-extrabold text-brand"></p></div>
+                    </div>
+                </section>
+
+                <!-- Riwayat perhitungan -->
+                <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm" aria-labelledby="history-title">
+                    <h2 id="history-title" class="mb-3 text-xl font-bold text-brand">Calculation History</h2>
+                    <p id="historyEmpty" class="text-sm text-slate-500">No calculations yet. Successful results will appear here.</p>
+                    <ol id="history" class="space-y-2"></ol>
+                    <button id="clearHistory" type="button" class="mt-3 hidden text-sm font-semibold text-red-600 underline hover:text-red-700">Clear history</button>
+                </section>
+
+            </div>
+
+            <!-- Tabel acuan skala nilai -->
+            <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-2" aria-labelledby="scale-title">
+                <h2 id="scale-title" class="mb-3 text-xl font-bold text-brand">UNAI Grade Conversion Standard</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse text-left text-sm">
+                        <thead>
+                            <tr class="bg-brand text-white">
+                                <th scope="col" class="border border-slate-200 px-3 py-2">Score (%)</th>
+                                <th scope="col" class="border border-slate-200 px-3 py-2">Letter Grade</th>
+                                <th scope="col" class="border border-slate-200 px-3 py-2">Grade Point</th>
+                            </tr>
+                        </thead>
+                        <tbody class="[&>tr:nth-child(even)]:bg-slate-50">
+                            <tr><td class="border border-slate-200 px-3 py-1.5">96-100</td><td class="border border-slate-200 px-3 py-1.5">A</td><td class="border border-slate-200 px-3 py-1.5">4.00</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">90-95</td><td class="border border-slate-200 px-3 py-1.5">A-</td><td class="border border-slate-200 px-3 py-1.5">3.67</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">86-89</td><td class="border border-slate-200 px-3 py-1.5">B+</td><td class="border border-slate-200 px-3 py-1.5">3.33</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">80-85</td><td class="border border-slate-200 px-3 py-1.5">B</td><td class="border border-slate-200 px-3 py-1.5">3.00</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">76-79</td><td class="border border-slate-200 px-3 py-1.5">B-</td><td class="border border-slate-200 px-3 py-1.5">2.67</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">70-75</td><td class="border border-slate-200 px-3 py-1.5">C+</td><td class="border border-slate-200 px-3 py-1.5">2.33</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">65-69</td><td class="border border-slate-200 px-3 py-1.5">C</td><td class="border border-slate-200 px-3 py-1.5">2.00</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">60-64</td><td class="border border-slate-200 px-3 py-1.5">C-</td><td class="border border-slate-200 px-3 py-1.5">1.67</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">55-59</td><td class="border border-slate-200 px-3 py-1.5">D+</td><td class="border border-slate-200 px-3 py-1.5">1.33</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">50-54</td><td class="border border-slate-200 px-3 py-1.5">D</td><td class="border border-slate-200 px-3 py-1.5">1.00</td></tr>
+                            <tr><td class="border border-slate-200 px-3 py-1.5">0-49</td><td class="border border-slate-200 px-3 py-1.5">F</td><td class="border border-slate-200 px-3 py-1.5">0.00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-2 text-xs text-slate-500">Source: Pedoman Akademik Universitas Advent Indonesia 2023-2028, Section 8.1.5, page 56.</p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 border-t-4 border-brand bg-slate-900 py-8 text-center text-sm text-slate-400">
+        <div class="mx-auto max-w-6xl space-y-1 px-4">
+            <p class="font-semibold text-white">Christian Anugrah Pay Karamoy</p>
+            <p>Information Systems, Universitas Advent Indonesia</p>
+            <p>&copy; <span id="year">2026</span> | Web Programming I Final Project</p>
+        </div>
+    </footer>
+</body>
+</html>
